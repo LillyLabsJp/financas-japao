@@ -144,7 +144,6 @@ virou "como justificar" em 26/10), visto permanente e checklist (07/10), tópico
 | até 31/12/2026 | Fim do ano do Furusato Nozei — pico de busca do site | Nenhuma mudança técnica pedida. Se a Lilly quiser divulgar, é decisão dela |
 | 10/01/2027 | Prazo de **chegada** do formulário One-Stop em papel | Já está correto nas páginas. Não alterar |
 | **08/01/2027** | Vence o prazo de justificativa do **2º turno** das Eleições 2026 | **Depois dessa data:** (1) remover a faixa da home — bloco entre `AVISO TEMPORARIO ELEICOES 2026 — INICIO` e `— FIM` no `index.html`; (2) revisar a página de eleições para "perdeu os prazos: como regularizar" (multa de R$ 3,51 por turno; justificativa em cartório até 30 dias após voltar ao Brasil), conferindo de novo no TSE; (3) atualizar as 4 datas de atualização listadas no comentário do topo da página, o `lastmod` no `sitemap.xml` e a linha no `llms.txt` |
-| fim de jan/2027 | Amazon Associates exigia 3 vendas qualificadas até aqui para manter a conta (registro de agosto) | Situação atual não registrada — **perguntar à Lilly** |
 
 ---
 
@@ -175,6 +174,10 @@ Conferidas em 3/12/2026 contra os arquivos (não só copiadas das notas antigas)
    revisada depois de 8/1.
 8. `img/kakeibo-folha-exemplo.webp` existe e **não deve ser conectado** como
    está (motivo no `ETAPA-6`, nota de 26/10).
+
+**Amazon Associates: conta aprovada** (Lilly, 3/12/2026). A exigência das 3
+vendas qualificadas até janeiro deixou de ser pendência. A tag do site é
+`financasnojap-22`; os relatórios da Amazon ficam no painel dela.
 
 **Resolvidos desde agosto** (constam como pendentes em documentos antigos):
 botões de compartilhar no pilar · mudança de outubro/2026 no pilar · guia da
