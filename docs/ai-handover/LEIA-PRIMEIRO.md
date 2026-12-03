@@ -143,6 +143,9 @@ virou "como justificar" em 26/10), visto permanente e checklist (07/10), tópico
 |---|---|---|
 | até 31/12/2026 | Fim do ano do Furusato Nozei — pico de busca do site | Nenhuma mudança técnica pedida. Se a Lilly quiser divulgar, é decisão dela |
 | 10/01/2027 | Prazo de **chegada** do formulário One-Stop em papel | Já está correto nas páginas. Não alterar |
+| 01/01/2027 | A calculadora do jūminzei passa sozinha para a renda de 2026 (dedução de salário de ¥740.000) | Nada a fazer: a troca é por data, no código (`ANO_DA_RENDA`). Só conferir que o texto "Em dezembro de 2026..." da calculadora ainda faz sentido e atualizá-lo |
+| quando o gensen de 2027 existir (dez/2027) | A simulação detalhada do Furusato pergunta "gensen de 2025 ou 2026" | Trocar as opções para 2026/2027 e a tabela `basicaIR2025` pela do ano anterior. Padrão sempre no ano **mais antigo** (o erro cai para o lado seguro) |
+| renda de 2028 | Acaba o adicional de ¥50.000 na dedução de salário (¥740.000 volta a ¥690.000) e o adicional da dedução básica de 2026–2027 | Revisar `deducaoTrabalho` e `basicaIR` nas quatro calculadoras antes do nenmatsu de 2028 |
 | **08/01/2027** | Vence o prazo de justificativa do **2º turno** das Eleições 2026 | **Depois dessa data:** (1) remover a faixa da home — bloco entre `AVISO TEMPORARIO ELEICOES 2026 — INICIO` e `— FIM` no `index.html`; (2) revisar a página de eleições para "perdeu os prazos: como regularizar" (multa de R$ 3,51 por turno; justificativa em cartório até 30 dias após voltar ao Brasil), conferindo de novo no TSE; (3) atualizar as 4 datas de atualização listadas no comentário do topo da página, o `lastmod` no `sitemap.xml` e a linha no `llms.txt` |
 
 ---
@@ -174,6 +177,12 @@ Conferidas em 3/12/2026 contra os arquivos (não só copiadas das notas antigas)
    revisada depois de 8/1.
 8. `img/kakeibo-folha-exemplo.webp` existe e **não deve ser conectado** como
    está (motivo no `ETAPA-6`, nota de 26/10).
+
+**Revisão fiscal das calculadoras feita em 3/12/2026** (commit `1a5a156`): Furusato
+(simples e detalhada), jūminzei, dependentes e salário conferidos contra a NTA, o Kyōkai
+Kenpo, o MHLW e as prefeituras. As quatro páginas dizem "Informações de dezembro de
+2026". Nova regra fixa: **toda calculadora fiscal mostra a data em que as regras foram
+conferidas**, e essa data só muda quando alguém conferir de novo na fonte.
 
 **Amazon Associates: conta aprovada** (Lilly, 3/12/2026). A exigência das 3
 vendas qualificadas até janeiro deixou de ser pendência. A tag do site é
