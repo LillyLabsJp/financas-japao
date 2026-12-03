@@ -56,7 +56,7 @@
     "url": "https://financasnojapao.com/"
   },
   "datePublished": "2026-07-31",
-  "dateModified":"2026-08-07",
+  "dateModified":"2026-12-03",
   "mainEntityOfPage": "https://financasnojapao.com/dependentes-no-brasil.html",
   "inLanguage": "pt-BR",
   "citation": [
@@ -355,7 +355,8 @@
           <h2>Quanto você economiza por dependente</h2>
         </div>
       </div>
-      <p class="sub">Estimativa da redução no imposto de renda e no imposto residencial.</p>
+      <p class="sub">Estimativa da redução no imposto de renda de 2026 e no imposto residencial de 2027, que é calculado sobre a renda de 2026.</p>
+      <p class="sub" style="font-size:.8rem;">Informações de dezembro de 2026: deduções conferidas na NTA e nas prefeituras em 3 de dezembro de 2026.</p>
 
       <div class="campo">
         <label for="renda-dep">Sua renda bruta anual (ienes)</label>
@@ -568,6 +569,7 @@
       <li><a href="https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/gensen/kokugai/index.htm" target="_blank" rel="noopener">Kokuzeichō — Aplicação da dedução para parentes residentes no exterior</a></li>
       <li><a href="https://www.nta.go.jp/publication/pamph/pdf/0022009-107_02.pdf" target="_blank" rel="noopener">Kokuzeichō — Formulário e orientações (PDF)</a></li>
       <li><a href="https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/gensen/kokugai/sokin/index02.htm" target="_blank" rel="noopener">Kokuzeichō — Detalhamento dos comprovantes de remessa</a></li>
+      <li><a href="https://www.nta.go.jp/publication/pamph/koho/kurashi/html/01_1.htm" target="_blank" rel="noopener nofollow">国税庁 (NTA) — Como o imposto de renda é calculado</a>, consultado em 3 de dezembro de 2026: a dedução básica de 2026 (¥1.040.000 até ¥4.890.000 de renda total, ¥670.000 até ¥6.550.000, ¥620.000 até ¥23.500.000) e as alíquotas.</li>
     </ul>
 
     <p style="margin-top:32px;">Este assunto se conecta com o <a href="imposto-residencial-juminzei.html">imposto residencial</a>, que é onde metade da economia aparece, e com a <a href="remessa-japao-brasil.html">comparação de serviços de remessa</a>, já que os comprovantes vêm de lá. E se quiser entender onde o 家族手当 (auxílio-família) aparece no seu contracheque, veja o <a href="entenda-seu-holerite-japao.html">guia completo do holerite japonês</a>.</p>
@@ -702,7 +704,10 @@
       if (l <=  4890000) return 1040000;
       if (l <=  6550000) return  670000;
       if (l <= 23500000) return  620000;
-      return 480000;
+      if (l <= 24000000) return  480000;
+      if (l <= 24500000) return  320000;
+      if (l <= 25000000) return  160000;
+      return 0;
     }
     var baseIR = Math.max(liquida - seguro - basicaIR(liquida), 0);
     var taxa   = aliquotaIR(baseIR);

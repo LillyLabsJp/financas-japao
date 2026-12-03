@@ -56,7 +56,7 @@
     "url": "https://financasnojapao.com/"
   },
   "datePublished": "2026-07-31",
-  "dateModified":"2026-08-07",
+  "dateModified":"2026-12-03",
   "mainEntityOfPage": "https://financasnojapao.com/imposto-residencial-juminzei.html",
   "inLanguage": "pt-BR",
   "citation": [
@@ -334,7 +334,8 @@
           <h2>Calcule o seu imposto residencial</h2>
         </div>
       </div>
-      <p class="sub">Informe a renda do <strong>ano passado</strong> — é sobre ela que a conta deste ano é feita.</p>
+      <p class="sub">Informe a renda do <strong>ano passado</strong> — é sobre ela que a conta deste ano é feita. Em dezembro de 2026, isso quer dizer a renda de 2025, que define o jūminzei de junho de 2026 a maio de 2027. A partir de janeiro de 2027, a calculadora passa sozinha para a renda de 2026 e as regras novas.</p>
+      <p class="sub" style="font-size:.8rem;">Informações de dezembro de 2026: deduções conferidas nas páginas das prefeituras em 3 de dezembro de 2026.</p>
 
       <div class="campo">
         <label for="renda-juminzei">Renda bruta anual do ano passado (ienes)</label>
@@ -543,6 +544,7 @@
     <ul>
       <li><a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/individual-inhabitant-tax.html" target="_blank" rel="noopener">Sōmushō — Imposto residencial individual para estrangeiros</a></li>
       <li><a href="https://www.soumu.go.jp/main_content/000679123.pdf" target="_blank" rel="noopener">Sōmushō — Guia oficial em português para estrangeiros que trabalham no Japão (PDF)</a></li>
+      <li><a href="https://www.city.fukuoka.lg.jp/zaisei/shisanzei/life/R9_kaisei.html" target="_blank" rel="noopener nofollow">Prefeitura de Fukuoka — Mudanças no imposto residencial a partir de 2027</a>, consultado em 3 de dezembro de 2026: a dedução mínima de salário de ¥650.000 (renda de 2025) e de ¥740.000 (rendas de 2026 e 2027).</li>
     </ul>
     <p style="font-size:.9rem;color:var(--color-text-muted);">Este é um dos poucos documentos do governo japonês publicados em português. Vale guardar o link — ele explica o sistema na língua, direto da fonte.</p>
 
@@ -641,9 +643,20 @@
 (function(){
   // mesma base de calculo usada na calculadora do Furusato Nozei,
   // pra que as duas paginas nunca se contradigam
+  // a calculadora pede a renda do ANO PASSADO, que define o jūminzei de junho
+  // deste ano a maio do proximo. a deducao de salario depende do ano da renda:
+  // renda de 2025 -> piso de 650.000 ate 1.900.000 (jūminzei 2026/27);
+  // renda de 2026 e 2027 -> piso de 740.000 ate 2.200.000 (jūminzei 2027 e 2028).
+  // conferido em 3/12/2026 nas paginas das prefeituras (Fukuoka, Ota, Hiroshima).
+  var ANO_DA_RENDA = new Date().getFullYear() - 1;
   function deducaoTrabalho(renda){
-    // Tabela de 2026 (NTA No.1410): o piso de 740.000 vale ate 2.200.000 de
-    // receita, e a faixa de 40% deixou de existir. Era 650.000 ate 1.900.000.
+    if (ANO_DA_RENDA <= 2025) {
+      if (renda <= 1900000) return 650000;
+      if (renda <= 3600000) return renda * 0.3 + 80000;
+      if (renda <= 6600000) return renda * 0.2 + 440000;
+      if (renda <= 8500000) return renda * 0.1 + 1100000;
+      return 1950000;
+    }
     if (renda <= 2200000) return 740000;
     if (renda <= 3600000) return renda * 0.3 + 80000;
     if (renda <= 6600000) return renda * 0.2 + 440000;
