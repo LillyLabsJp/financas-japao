@@ -1,5 +1,8 @@
 # START — como começar uma conversa nova
 
+> **Substituído em 3/12/2026.** Comece por `LEIA-PRIMEIRO.md`, que tem o prompt
+> inicial atualizado (seção 9). Este arquivo fica como histórico.
+
 Documento curto. Serve para abrir uma conversa nova já com o contexto certo.
 
 ---

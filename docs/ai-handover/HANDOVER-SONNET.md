@@ -1,5 +1,9 @@
 # HANDOVER — Finanças no Japão
 
+> **Atualização de 3/12/2026:** o estado do projeto (commit, páginas,
+> pendências) está em `LEIA-PRIMEIRO.md`. Deste arquivo, continuam valendo as
+> seções 9 a 17. As seções 3, 6, 7, 18 e 19 pararam em 6 de agosto.
+
 Documento operacional para continuidade do projeto em uma nova conversa.
 Última atualização: 6 de agosto de 2026.
 

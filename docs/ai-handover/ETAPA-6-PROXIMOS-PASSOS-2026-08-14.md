@@ -1,5 +1,9 @@
 # Handover — estado do projeto e próximos passos — 14 de agosto de 2026
 
+> **Nota de 3/12/2026:** diário de 14/08 a 26/10. As pendências daqui foram
+> reconferidas e consolidadas em `LEIA-PRIMEIRO.md` (seção 7). Leia este arquivo
+> pelo histórico e pelas lições, não como lista de tarefas.
+
 > Escrito ao fim de uma sessão longa que fez as Etapas 3, 4 e 5, mais a reescrita
 > da `sobre`, a correção da política de privacidade e a reescrita da `remessa`.
 > Objetivo deste documento: a próxima sessão começar sem redescobrir nada.
