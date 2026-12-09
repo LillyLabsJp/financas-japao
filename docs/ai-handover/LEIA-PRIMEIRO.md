@@ -143,6 +143,7 @@ virou "como justificar" em 26/10), visto permanente e checklist (07/10), tópico
 |---|---|---|
 | até 31/12/2026 | Fim do ano do Furusato Nozei — pico de busca do site | Nenhuma mudança técnica pedida. Se a Lilly quiser divulgar, é decisão dela |
 | 10/01/2027 | Prazo de **chegada** do formulário One-Stop em papel | Já está correto nas páginas. Não alterar |
+| jan/2027 | A Embaixada do Japão prevê reabrir os pedidos do Working Holiday (cota de 2027: até 500) | Quando sair a data, atualizar `working-holiday-japao.html`: tabela "em números", linha do tempo, quadro "Situação das inscrições", FAQ "Quando abrem…" (visível **e** JSON-LD), datas, `sitemap.xml` e `llms.txt`. Conferir também os consulados além de Brasília e Rio |
 | 01/01/2027 | A calculadora do jūminzei passa sozinha para a renda de 2026 (dedução de salário de ¥740.000) | Nada a fazer: a troca é por data, no código (`ANO_DA_RENDA`). Só conferir que o texto "Em dezembro de 2026..." da calculadora ainda faz sentido e atualizá-lo |
 | quando o gensen de 2027 existir (dez/2027) | A simulação detalhada do Furusato pergunta "gensen de 2025 ou 2026" | Trocar as opções para 2026/2027 e a tabela `basicaIR2025` pela do ano anterior. Padrão sempre no ano **mais antigo** (o erro cai para o lado seguro) |
 | renda de 2028 | Acaba o adicional de ¥50.000 na dedução de salário (¥740.000 volta a ¥690.000) e o adicional da dedução básica de 2026–2027 | Revisar `deducaoTrabalho` e `basicaIR` nas quatro calculadoras antes do nenmatsu de 2028 |
