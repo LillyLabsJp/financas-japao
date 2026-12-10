@@ -1,7 +1,8 @@
 # LEIA PRIMEIRO — Finanças no Japão
 
 Documento de entrada do projeto. Escrito em **3 de dezembro de 2026** para a
-passagem da execução técnica ao **Kai**. Vale para qualquer assistente que
+passagem da execução técnica ao **Kai**; **conferência final em 10 de dezembro
+de 2026** (seções 3, 5, 6, 7, 10 e 11). Vale para qualquer assistente que
 assumir o site.
 
 > **Este arquivo substitui o estado descrito nos documentos anteriores.** Onde
@@ -36,13 +37,26 @@ assumir o site.
    limites de autonomia, protocolos. Essas regras continuam valendo.
    As seções 3, 6, 7, 18 e 19 desse arquivo estão **desatualizadas** (param em
    6 de agosto) — use a seção 5 abaixo no lugar delas.
-4. `ROADMAP-E-IDEIAS.md` — só quando a tarefa for de planejamento. Ideia
+4. `AFILIADOS-E-CANAIS.md` — contas de afiliado (Amazon, Wise, Rakuten),
+   etiquetas por canal, canais cadastrados e o que a Amazon Japão exige de
+   divulgação. Ler antes de mexer em qualquer link de afiliado ou post.
+5. `ROADMAP-E-IDEIAS.md` — só quando a tarefa for de planejamento. Ideia
    listada lá **não é** tarefa autorizada.
-5. `ETAPA-6-PROXIMOS-PASSOS-2026-08-14.md` — diário de agosto a outubro. Útil
+6. `ETAPA-6-PROXIMOS-PASSOS-2026-08-14.md` — diário de agosto a outubro. Útil
    como histórico e pelas lições (aviso "valide antes de afirmar", regras de
    imagem, bug da `deducaoTrabalho`). Não é lista de tarefas atual.
 
 `START-SONNET.md`, as auditorias de agosto e a pasta `arquivo/` são histórico.
+Em `arquivo/` estão também:
+- `HANDOVER-KAI-2026-11-05.md`: o pacote de 5/11. Tem arquitetura, SEO/GEO,
+  histórico do AdSense, as 33 decisões que não devem ser revertidas e o sistema
+  de design.
+  O **estado** dele foi substituído por este arquivo; as decisões e o design
+  continuam valendo, com a exceção da decisão nº 19, explicada em
+  `AFILIADOS-E-CANAIS.md` §2.
+- `NOTAS-PROJETO-CLAUDE-2026-08-a-10.md`: notas que existiam só no Projeto do
+  Claude. Inclui o contorno para a trava do Git e as checagens do Search
+  Console de outubro.
 
 ---
 
@@ -51,7 +65,7 @@ assumir o site.
 | | |
 |---|---|
 | Pasta do projeto no computador da Lilly | `C:\Users\lilia\GitHub\financas-japao` |
-| Último commit publicado | `a435866` — 3 dez 2026 — "Atualiza faixa e pagina das Eleicoes 2026 para o prazo do 2o turno" |
+| Último commit de conteúdo do site | `0e3c964` — 10 dez 2026 — "Atualiza a pagina do Working Holiday com a situacao de dezembro de 2026". Depois dele, só commits de documentação. Confira sempre com `git log` |
 | Páginas públicas | 33, todas no `sitemap.xml` |
 | Páginas internas (noindex, bloqueadas no `robots.txt`) | `conceito-visual-novo.html`, `gerador-utm-facebook.html` |
 | Redirecionamento | `onde-fazer-furusato-nozei.htm` → versão `.html` (noindex) |
@@ -83,7 +97,8 @@ Detalhes que já custaram tempo:
   é LF; o Windows converte na saída. Não é erro e não precisa de commit próprio.
 - **Controle de tela do GitHub Desktop funciona** (testado em 3/12/2026), mas
   exige liberar **dois** itens: o aplicativo "GitHub Desktop" **e** o processo
-  `githubdesktop.exe` da pasta `app-3.6.10`. Só com o primeiro, a janela fica
+  `githubdesktop.exe` da pasta da versão instalada (`app-3.7.1` em dez/2026; o
+  nome muda a cada atualização). Só com o primeiro, a janela fica
   escondida. (O `ETAPA-6` diz que não funciona — estava desatualizado.)
 - Quando a Lilly for commitar ela mesma, entregue **Summary e Description
   prontos**, em bloco de código, para copiar e colar.
@@ -135,6 +150,18 @@ virou "como justificar" em 26/10), visto permanente e checklist (07/10), tópico
 2026 (26/10), correção da tabela mensal de dezembro na calculadora de salário
 (05/11).
 
+Depois do pacote de 5/11 (todas publicadas):
+- **03/12:** faixa e página das Eleições no prazo do 2º turno (`a435866`).
+- **03/12:** links de afiliado da Wise e exemplo de custo novo; link "Como usar
+  a Wise" no rodapé de 30 páginas (`091351f`).
+- **03/12:** limite de renda do cônjuge no Furusato (`5ceef77`).
+- **03/12:** revisão fiscal das calculadoras, "Informações de dezembro de 2026"
+  (`1a5a156`).
+- **10/12:** Working Holiday reescrita para SEO/GEO, com o encerramento de 2/12
+  e a reabertura prevista para janeiro de 2027 (`0e3c964`).
+
+O site em si continua com 33 páginas públicas.
+
 ---
 
 ## 6. Calendário — datas que pedem ação
@@ -143,7 +170,7 @@ virou "como justificar" em 26/10), visto permanente e checklist (07/10), tópico
 |---|---|---|
 | até 31/12/2026 | Fim do ano do Furusato Nozei — pico de busca do site | Nenhuma mudança técnica pedida. Se a Lilly quiser divulgar, é decisão dela |
 | 10/01/2027 | Prazo de **chegada** do formulário One-Stop em papel | Já está correto nas páginas. Não alterar |
-| jan/2027 | A Embaixada do Japão prevê reabrir os pedidos do Working Holiday (cota de 2027: até 500) | Quando sair a data, atualizar `working-holiday-japao.html`: tabela "em números", linha do tempo, quadro "Situação das inscrições", FAQ "Quando abrem…" (visível **e** JSON-LD), datas, `sitemap.xml` e `llms.txt`. Conferir também os consulados além de Brasília e Rio |
+| jan/2027 | A Embaixada do Japão prevê reabrir os pedidos do Working Holiday (cota de 2027: até 500). Existe uma tarefa agendada no Claude, "Vigiar reabertura do Working Holiday Japão", que confere todo dia às 18h41 e avisa a Lilly. **Ela para de funcionar se a assinatura do Claude for encerrada.** Sem ela, conferir manualmente https://www.br.emb-japan.go.jp/itpr_pt/visto.html a partir de janeiro | Quando sair a data, atualizar `working-holiday-japao.html`: tabela "em números", linha do tempo, quadro "Situação das inscrições", FAQ "Quando abrem…" (visível **e** JSON-LD), datas, `sitemap.xml` e `llms.txt`. Conferir também os consulados além de Brasília e Rio |
 | 01/01/2027 | A calculadora do jūminzei passa sozinha para a renda de 2026 (dedução de salário de ¥740.000) | Nada a fazer: a troca é por data, no código (`ANO_DA_RENDA`). Só conferir que o texto "Em dezembro de 2026..." da calculadora ainda faz sentido e atualizá-lo |
 | quando o gensen de 2027 existir (dez/2027) | A simulação detalhada do Furusato pergunta "gensen de 2025 ou 2026" | Trocar as opções para 2026/2027 e a tabela `basicaIR2025` pela do ano anterior. Padrão sempre no ano **mais antigo** (o erro cai para o lado seguro) |
 | renda de 2028 | Acaba o adicional de ¥50.000 na dedução de salário (¥740.000 volta a ¥690.000) e o adicional da dedução básica de 2026–2027 | Revisar `deducaoTrabalho` e `basicaIR` nas quatro calculadoras antes do nenmatsu de 2028 |
@@ -186,8 +213,47 @@ Kenpo, o MHLW e as prefeituras. As quatro páginas dizem "Informações de dezem
 conferidas**, e essa data só muda quando alguém conferir de novo na fonte.
 
 **Amazon Associates: conta aprovada** (Lilly, 3/12/2026). A exigência das 3
-vendas qualificadas até janeiro deixou de ser pendência. A tag do site é
-`financasnojap-22`; os relatórios da Amazon ficam no painel dela.
+vendas qualificadas até janeiro deixou de ser pendência. Em 10/12/2026 a conta
+passou a ter **três canais e três etiquetas**:
+
+| Canal | Etiqueta |
+|---|---|
+| Site | `financasnojap-22` |
+| YouTube | `fnjyoutube-22` |
+| Facebook | `fnjfacebook-22` |
+
+Tudo sobre afiliados, inclusive as regras de divulgação, está em
+`AFILIADOS-E-CANAIS.md`.
+
+**Pendências novas, de 3/12 a 10/12/2026:**
+
+9. **Frase de associado da Amazon no site.** O contrato da Amazon Japão (§5)
+   exige 「Amazonのアソシエイトとして、Finanças no Japãoは適格販売により収入を得ています。」
+   ou frase substancialmente igual, em lugar visível. O site ainda não tem
+   essa frase, nem a versão em português que a Lilly escolheu em 10/12.
+   Mexe em página pública, então precisa do aval dela. Detalhes em
+   `AFILIADOS-E-CANAIS.md` §4.
+10. **`amazon-furusato-nozei.html` — quatro decisões da Lilly em aberto desde
+    5/12.** A página ainda mostra "Revisado em 30 de julho de 2026". Não tem
+    aviso do prazo de 31/12 e não tem evento de clique do GA4 nos links. Os
+    dois botões "Doar pela Amazon" e "Veja como fazer" foram sugeridos e não
+    aprovados. Pôr link em produto específico vai **contra** a decisão nº 17
+    de `arquivo/HANDOVER-KAI-2026-11-05.md`.
+11. **Guia da Wise "rastreado, mas não indexado"** no Search Console (relatório
+    de novembro). Um texto com a experiência pessoal da Lilly ajudaria, mas
+    depende dela.
+12. **Ideias oferecidas e não pedidas:** seção de cadernos de Kakeibo com links
+    da Amazon (cuidado com a decisão nº 16 do mesmo arquivo, "nada de página
+    fina para afiliado"). Já está **respondido** se a doação de Furusato pela
+    Amazon dá comissão: dá, 2% (relatório de 3/12). Mas as vendas vieram como
+    "Other", não pela etiqueta do site. Ver `AFILIADOS-E-CANAIS.md` §1.
+
+**Decisão da Lilly sobre o GA4 (3/12/2026): não mexer.** O tráfego dela
+própria não está excluído e ela quis deixar assim.
+
+**Search Console, 3 a 30/11/2026:** 89 cliques, 2,03 mil impressões, 31 de 33
+páginas indexadas. Em 5/12, a busca orgânica por "furusato nozei como fazer"
+era a maior fonte. O Facebook trouxe poucas sessões.
 
 **Resolvidos desde agosto** (constam como pendentes em documentos antigos):
 botões de compartilhar no pilar · mudança de outubro/2026 no pilar · guia da
@@ -227,8 +293,9 @@ O resumo. A versão completa está nas seções indicadas.
 > `main`, pasta local `C:\Users\lilia\GitHub\financas-japao`).
 >
 > Leia, nesta ordem: `docs/ai-handover/LEIA-PRIMEIRO.md` inteiro;
-> `docs/ai-handover/COMO-TRABALHAR-COM-LILLY.md`; e as seções 9 a 17 de
-> `docs/ai-handover/HANDOVER-SONNET.md`.
+> `docs/ai-handover/COMO-TRABALHAR-COM-LILLY.md`; as seções 9 a 17 de
+> `docs/ai-handover/HANDOVER-SONNET.md`; e, antes de mexer em link de afiliado,
+> `docs/ai-handover/AFILIADOS-E-CANAIS.md`.
 >
 > Antes da primeira tarefa, confirme: último commit, se há alterações não
 > commitadas, se o site abre, e quais acessos você tem nesta sessão (arquivos,
@@ -241,3 +308,71 @@ O resumo. A versão completa está nas seções indicadas.
 >
 > Não mude conteúdo fiscal, design aprovado, domínio ou hospedagem sem minha
 > autorização. Não me peça o que está no repositório ou nestes documentos.
+
+---
+
+## 10. Materiais fora do GitHub — onde estão
+
+Conferido em 10/12/2026 no computador da Lilly. **Nada disso está no
+repositório.** O OneDrive tem cópia na nuvem; a pasta Downloads, não.
+
+**OneDrive — `Área de Trabalho\GERAL\FINANCAS NO JPN\` (com backup):**
+- `HANDOVER-KAI.md` e `financas-japao-handover-2026-11-05.zip`: pacote de 5/11.
+  Cópia do `.md` em `docs/ai-handover/arquivo/`.
+- `GUIA-MESTRE-YOUTUBE-FINANCAS-NO-JAPAO.md`: identidade editorial do canal do
+  YouTube (ago/2026).
+- `Financas no Japao YouTube;\`: vídeo do Furusato de setembro, com o projeto
+  (`Projeto-Furusato-Nozei-2026.zip`), narrações MP3, legenda `.srt`, reels e
+  thumbnail. São o "roteiro e gráficos do vídeo do Furusato" que o pacote de 5/11
+  não tinha achado.
+- `LOGOS FINANCAS NO JAPAO\`: logos em PNG.
+- `PASTA CLAUDINHO BY KAI 04AUG\`: os pacotes de página que o Kai mandou em
+  agosto e o mapa SEO/GEO do Furusato (`.docx`).
+- `INSTRUCOES BY HAIKU TO KAI\`: igual a `docs/marketing/`.
+
+**Só na pasta Downloads (sem backup) — convém mover para o OneDrive:**
+- **Vídeos de dezembro:**
+  - `Furusato_Simulacao_Ana_Reels.mp4`, `Furusato_Nozei__Simulação.mp4`,
+    `Furusato-Amazon-Japao.mp4`, `Furusato_Nozei_Financas_no_Japao.mp4`,
+    `Churrasco-e-Imposto-Facebook.mp4`, `Furusato-Nozei-2000-ienes.mp4`,
+    `Financas-no-Japao-100-mil-ienes.mp4`, `cambio-do-dia-2026-12-04.mp4`;
+  - thumbnails `Furusato Nozei_ ¥58.000…png`;
+  - `Gerador-HyperFrames.zip`.
+  - O vídeo da "Ana" usa a música "Lofi Return", de half.cool.
+- **Holerite (set/2026):** `Kit-Holerite-revisado.zip`,
+  `Holerite-previa-projeto.zip`, `Holerite-final-com-logo.mp4`,
+  `Holerite-Reel-60s.mp4`, `HOLERITE THUMB_…png`,
+  `FONTE-APROVADA-YT001-HOLERITE.md` e as narrações `sayuri…mp3`.
+- **Kakeibo (out/2026):** `O_Método_Kakeibo.mp4`, `O_Segredo_do_Kakeibo.mp4`,
+  `kakeibo-folha-exemplo.pdf`.
+- **Imagens originais em tamanho cheio** que viraram heroes e imagens sociais
+  (`ChatGPT Image …png` de ago–set, `holerite imagem*.png`, `furusato
+  imagem*.png`, `queijo*.png`). Mockups da Wise (`mockup-wise*.html/.png`).
+- Relatórios da Amazon de 3/12 (`Tracking-Id-…zip`, `Category-…zip`,
+  `Linked-Product-…zip`).
+
+**Só nas contas (não existem em arquivo):** configurações do GitHub Pages, DNS
+e domínio; Search Console, GA4, AdSense; painéis da Amazon, Partnerize/Wise e
+Rakuten; vídeos publicados no YouTube e na Página do Facebook.
+
+---
+
+## 11. Decisões de dezembro de 2026 (registradas aqui para não ficarem só na conversa)
+
+- **3/12:** a passagem ao Kai ficou para depois. Por enquanto o trabalho segue
+  a três: Lilly, Claude e Kai.
+- **3/12:** links de afiliado da Wise publicados (muda a decisão nº 19 do
+  pacote de 5/11; ver `AFILIADOS-E-CANAIS.md` §2).
+- **3/12:** GA4 fica como está.
+- **3/12:** toda calculadora fiscal mostra "Informações de <mês/ano>". Essa data
+  só muda quando alguém conferir as regras de novo na fonte.
+- **10/12:** canais da Amazon e etiquetas separadas por canal (tabela na
+  seção 7).
+- **10/12:** frase de divulgação escolhida pela Lilly: "O Finanças no Japão
+  participa do Programa de Associados da Amazon e recebe comissões por compras
+  qualificadas feitas pelos links." Usar junto com a frase oficial em japonês.
+- **Regra permanente:** nunca impulsionar post nem pagar anúncio com link da
+  Amazon. Desde 20/04/2026 essas vendas não geram comissão.
+- **Tarefas agendadas no Claude:** "Vigiar reabertura do Working Holiday
+  Japão" (diária, até 28/02/2027) e "Alerta ia video teste gratis" (semanal).
+  As duas **dependem da assinatura do Claude**.
