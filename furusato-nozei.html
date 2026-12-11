@@ -404,9 +404,14 @@
 }
 .fu-res-txt{flex:1;min-width:180px;margin:0;font-size:.88rem;color:var(--color-text-muted);line-height:1.55;}
 .fu-res-btn{flex-shrink:0;white-space:nowrap;text-decoration:none;}
+.fu-res-botoes{display:flex;gap:10px;flex-wrap:wrap;flex-shrink:0;}
+.fu-res-afil{margin:8px 0 0;font-size:.8rem;color:var(--color-text-muted);}
+.fnj-prazo{display:inline-flex;align-items:center;gap:6px;margin:12px 0 0;padding:6px 12px;border-radius:999px;background:#fff4e0;color:#8a4b00;font-size:.85rem;font-weight:700;line-height:1.35;}
+.fnj-prazo[hidden]{display:none;}
 @media(max-width:700px){
   .fu-resultado-faixa{gap:16px;padding:20px;}
   .fu-res-btn{width:100%;text-align:center;justify-content:center;}
+  .fu-res-botoes{width:100%;}
 }
 
 .fu-aviso-fin{
@@ -1103,8 +1108,13 @@
             <span class="fu-res-val">¥<span id="valor-limite">0</span></span>
           </div>
           <p class="fu-res-txt">Este é o valor máximo que você pode doar recebendo o benefício fiscal — com <strong>¥2.000</strong> de custo real no ano inteiro.</p>
-          <a class="btn fu-res-btn" href="amazon-furusato-nozei.html">Veja como fazer</a>
+          <div class="fu-res-botoes">
+            <a class="btn fu-res-btn" href="https://www.amazon.co.jp/fmc/furusato?tag=financasnojap-22" target="_blank" rel="sponsored nofollow noopener">Doar pela Amazon</a>
+            <a class="btn-secondary fu-res-btn" href="amazon-furusato-nozei.html">Veja como fazer</a>
+          </div>
         </div>
+        <p class="fnj-prazo" hidden></p>
+        <p class="fu-res-afil">"Doar pela Amazon" é link de afiliado: se você doar por ele, o site recebe uma pequena comissão, sem custo a mais pra você.</p>
         <p class="custo-real">Doando até esse valor, seu custo real é de <strong>¥2.000</strong> — todo o resto volta como desconto no imposto do ano que vem. Os presentes são o seu lucro.</p>
         <p class="nota" id="nota-metodologia">Estimativa conservadora (com margem de segurança e arredondada para baixo), baseada na fórmula oficial do <a href="https://www.soumu.go.jp/" target="_blank" rel="noopener nofollow">Sōmushō</a>. Assume assalariado com desconto padrão de seguro social (15% da renda). Financiamento imobiliário, despesas médicas altas e outras deduções diminuem o limite real. Na dúvida, doe um pouco abaixo.</p>
         <div class="leitor-acoes">
@@ -2119,6 +2129,11 @@ document.querySelectorAll('.calculator input, .calculator select').forEach(funct
     }
   });
 });
+</script>
+<script>
+/* Aviso de prazo do Furusato: aparece so em novembro e dezembro e calcula
+   sozinho os dias que faltam. Fora dessa epoca fica escondido. */
+(function(){var h=new Date(),m=h.getMonth();if(m<10)return;var a=h.getFullYear(),f=new Date(a,11,31,23,59,59),d=Math.ceil((f-h)/864e5);var t=m===11?(d<=1?'Hoje \u00e9 o \u00faltimo dia para doar no ano de '+a+'.':'Faltam '+d+' dias para doar no ano de '+a+' (prazo: 31 de dezembro).'):'Doa\u00e7\u00f5es de '+a+' s\u00f3 at\u00e9 31 de dezembro.';var els=document.querySelectorAll('.fnj-prazo');for(var i=0;i<els.length;i++){els[i].textContent='\u23f0 '+t;els[i].hidden=false;}})();
 </script>
 </body>
 </html>

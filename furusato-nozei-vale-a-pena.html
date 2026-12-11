@@ -159,6 +159,10 @@
 .vp-final-cta h2{margin:0;font-size:1.4rem;}
 .vp-final-cta p{margin:4px 0 0;color:var(--color-text-muted);}
 .vp-final-links{display:flex;gap:10px;flex-wrap:wrap;}
+.vp-final-links a.vp-link-amazon{background:var(--color-red);border-color:var(--color-red);color:#fff;}
+.vp-afil{margin:10px 0 0;font-size:.8rem;color:var(--color-text-muted);}
+.fnj-prazo{display:inline-flex;align-items:center;gap:6px;margin:12px 0 0;padding:6px 12px;border-radius:999px;background:#fff4e0;color:#8a4b00;font-size:.85rem;font-weight:700;line-height:1.35;}
+.fnj-prazo[hidden]{display:none;}
 .vp-final-links a{padding:10px 14px;border-radius:10px;background:#fff;border:1px solid var(--color-border);text-decoration:none;font-weight:700;font-size:.85rem;color:var(--color-text);}
 </style>
 </head>
@@ -455,8 +459,11 @@
           <a href="one-stop-furusato-nozei.html">Guia do One-Stop</a>
           <a href="como-conferir-desconto-furusato-nozei.html">Como conferir o desconto</a>
           <a href="o-que-e-furusato-nozei.html">Entender desde o começo</a>
+          <a class="vp-link-amazon" href="https://www.amazon.co.jp/fmc/furusato?tag=financasnojap-22" target="_blank" rel="sponsored nofollow noopener">Ver presentes na Amazon</a>
         </div>
       </div>
+      <p class="vp-afil">"Ver presentes na Amazon" é link de afiliado: se você doar por ele, o site recebe uma pequena comissão, sem custo a mais pra você.</p>
+      <p class="fnj-prazo" hidden></p>
     </div>
   </section>
   <div class="container section" style="padding-top:0">
@@ -549,5 +556,10 @@
 </footer>
 
 <script src="main.js?v=2026-08-13b"></script>
+<script>
+/* Aviso de prazo do Furusato: aparece so em novembro e dezembro e calcula
+   sozinho os dias que faltam. Fora dessa epoca fica escondido. */
+(function(){var h=new Date(),m=h.getMonth();if(m<10)return;var a=h.getFullYear(),f=new Date(a,11,31,23,59,59),d=Math.ceil((f-h)/864e5);var t=m===11?(d<=1?'Hoje \u00e9 o \u00faltimo dia para doar no ano de '+a+'.':'Faltam '+d+' dias para doar no ano de '+a+' (prazo: 31 de dezembro).'):'Doa\u00e7\u00f5es de '+a+' s\u00f3 at\u00e9 31 de dezembro.';var els=document.querySelectorAll('.fnj-prazo');for(var i=0;i<els.length;i++){els[i].textContent='\u23f0 '+t;els[i].hidden=false;}})();
+</script>
 </body>
 </html>

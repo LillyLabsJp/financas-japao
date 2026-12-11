@@ -178,6 +178,8 @@
 /* O .eyebrow do style.css e vermelho. Neste hero vai ambar Amazon:
    sobre a area clara da foto o laranja puro daria 2,14:1. */
 .rk-hero-foto .eyebrow{color:var(--amz-ambar);}
+.fnj-prazo{display:inline-flex;align-items:center;gap:6px;margin:12px 0 0;padding:6px 12px;border-radius:999px;background:#fff4e0;color:#8a4b00;font-size:.85rem;font-weight:700;line-height:1.35;}
+.fnj-prazo[hidden]{display:none;}
 
 /* Nao existe regra .lead no style.css — a rakuten define a dela dentro
    do proprio arquivo. Sem isto o paragrafo do hero ficaria sem cor,
@@ -395,6 +397,7 @@
           <a class="btn-secondary" href="https://www.amazon.co.jp/fmc/furusato?tag=financasnojap-22" target="_blank" rel="sponsored nofollow noopener">Abrir Amazon Furusato</a>
         </div>
         <p class="rk-af-nota">Link de afiliado: você não paga nada a mais por usar nossos links.</p>
+        <p class="fnj-prazo" hidden></p>
 
         <div class="fu-confianca">
           <span class="fu-conf-item">
@@ -797,6 +800,7 @@
     <div class="cta-amazon">
       <p>Pronto pra doar? Acesse a seção de Furusato Nozei direto na Amazon Japão.</p>
       <a class="btn" href="https://www.amazon.co.jp/fmc/furusato?tag=financasnojap-22" target="_blank" rel="sponsored nofollow noopener">Abrir Amazon Furusato Nozei →</a>
+      <p class="fnj-prazo" hidden></p>
     </div>
 
     <div class="faq">
@@ -971,5 +975,10 @@
 </footer>
 
 <script src="main.js?v=2026-08-14"></script>
+<script>
+/* Aviso de prazo do Furusato: aparece so em novembro e dezembro e calcula
+   sozinho os dias que faltam. Fora dessa epoca fica escondido. */
+(function(){var h=new Date(),m=h.getMonth();if(m<10)return;var a=h.getFullYear(),f=new Date(a,11,31,23,59,59),d=Math.ceil((f-h)/864e5);var t=m===11?(d<=1?'Hoje \u00e9 o \u00faltimo dia para doar no ano de '+a+'.':'Faltam '+d+' dias para doar no ano de '+a+' (prazo: 31 de dezembro).'):'Doa\u00e7\u00f5es de '+a+' s\u00f3 at\u00e9 31 de dezembro.';var els=document.querySelectorAll('.fnj-prazo');for(var i=0;i<els.length;i++){els[i].textContent='\u23f0 '+t;els[i].hidden=false;}})();
+</script>
 </body>
 </html>
