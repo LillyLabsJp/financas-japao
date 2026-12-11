@@ -391,6 +391,14 @@ Rakuten; vídeos publicados no YouTube e na Página do Facebook.
   `Furusato_Simulacao_Ana_Reels.mp4`, com etiqueta `fnjyoutube-22` e vídeo
   relacionado apontando para o vídeo longo.
 
+- **11/12:** aviso de conferência na calculadora do Furusato quando a renda
+  passa de ¥30 milhões (`#aviso-renda-alta`). Motivo: um zero a mais na
+  digitação (¥42.000.000 em vez de ¥4.200.000) produzia um limite dez vezes
+  maior, sem nada na tela indicando o erro, e doar por esse número custa do
+  próprio bolso. O aviso **não bloqueia** o cálculo, que continua correto para
+  qualquer faixa: só pede conferência. A fórmula não mudou, então a data de
+  conferência fiscal das regras continua sendo 3/12/2026.
+
 ### Diagnóstico de alcance, 11/12/2026
 
 Levantado nesta data, contra os canais:

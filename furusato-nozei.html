@@ -978,6 +978,12 @@
 
         <button class="btn btn-full" type="button" style="margin-top:16px;" onclick="rolarAteResultado=true; calcularLimite();">Calcular meu limite</button>
 
+        <div class="fu-aviso-fin" id="aviso-renda-alta">
+          <strong>⚠️ Confira o valor da renda.</strong>
+          <p>Você digitou <strong id="renda-alta-valor"></strong> de renda anual. É um valor alto para salário — se escapou um zero a mais, o limite abaixo sai <strong>dez vezes maior do que deveria</strong>, e doar por ele significa pagar a diferença do próprio bolso.</p>
+          <p>Se a renda estiver certa mesmo, siga em frente: o cálculo vale para qualquer faixa. Só vale conferir antes de doar.</p>
+        </div>
+
         <div class="fu-aviso-fin" id="aviso-financiamento">
           <strong>⚠️ Atenção: você marcou financiamento imobiliário.</strong>
           <p>O abatimento do financiamento (jūtaku rōn kōjo) já reduz o seu imposto de renda diretamente. Sobra menos imposto para o Furusato Nozei compensar, e <strong>o seu limite real pode ser bem menor que o calculado aqui</strong> — em alguns casos, quase zero.</p>
@@ -2038,6 +2044,21 @@ function calcularLimite(){
   var temFinanciamento = elFin && elFin.getAttribute('data-valor') === '1';
   var avisoFin = document.getElementById('aviso-financiamento');
   if (avisoFin) avisoFin.style.display = temFinanciamento ? 'block' : 'none';
+
+  // Renda muito acima da faixa de salario comum: provavel zero a mais na digitacao.
+  // Nao bloqueia o calculo (a renda pode ser real), so pede conferencia, porque um
+  // limite dez vezes maior leva a pessoa a doar alem do que volta.
+  var LIMIAR_RENDA_ALTA = 30000000;
+  var avisoRenda = document.getElementById('aviso-renda-alta');
+  if (avisoRenda) {
+    if (renda > LIMIAR_RENDA_ALTA) {
+      var elValor = document.getElementById('renda-alta-valor');
+      if (elValor) elValor.textContent = '\u00a5' + renda.toLocaleString('pt-BR');
+      avisoRenda.style.display = 'block';
+    } else {
+      avisoRenda.style.display = 'none';
+    }
+  }
 
   if (renda <= 0) return;
 
