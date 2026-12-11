@@ -393,9 +393,9 @@ Rakuten; vídeos publicados no YouTube e na Página do Facebook.
 
 - **11/12:** aviso de conferência na calculadora do Furusato quando a renda
   passa de ¥30 milhões (`#aviso-renda-alta`). Motivo: um zero a mais na
-  digitação (¥42.000.000 em vez de ¥4.200.000) produzia um limite dez vezes
-  maior, sem nada na tela indicando o erro, e doar por esse número custa do
-  próprio bolso. O aviso **não bloqueia** o cálculo, que continua correto para
+  digitação (¥42.000.000 em vez de ¥4.200.000) levava o limite de ¥41.000 para
+  ¥1.221.000 — quase trinta vezes, porque a alíquota de IR sobe junto — sem nada
+  na tela indicando o erro, e doar por esse número custa do próprio bolso. O aviso **não bloqueia** o cálculo, que continua correto para
   qualquer faixa: só pede conferência. A fórmula não mudou, então a data de
   conferência fiscal das regras continua sendo 3/12/2026.
 
