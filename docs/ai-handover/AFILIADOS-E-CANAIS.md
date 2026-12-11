@@ -165,15 +165,20 @@ oficial em japonês**.
 | **YouTube** | Na aba "Sobre" do canal **e** na descrição de cada vídeo que tiver link da Amazon, antes do corte "…mais" |
 | **Página do Facebook** | No "Sobre"/apresentação da página **e** no texto de cada post com link (ou no comentário onde o link estiver): por exemplo "Link de afiliado" ou "#PR" + a frase |
 
-### 4.5 Situação em 10/12/2026 — pendente
+### 4.5 Situação em 11/12/2026
 
-- **O site ainda não tem a frase oficial em japonês nem a frase nova em
-  português.** Ele tem avisos em português junto dos links (por exemplo, "Esta
-  página contém links de afiliado da Amazon…") e um parágrafo em
-  `privacidade.html`. Acrescentar a frase muda página pública, então precisa
-  do aval da Lilly.
-- **YouTube e Facebook:** a Lilly vai pôr a frase na descrição/"Sobre". Não
-  confirmado.
+- **Site: feito em 11/12/2026.** As duas frases estão no `footer-bottom` das
+  33 páginas públicas, acima do aviso legal — a em português primeiro e a
+  oficial em japonês em seguida, no mesmo parágrafo (`<span lang="ja">`). A
+  classe `.footer-amazon` usa `--color-text-muted`, mais forte que o resto do
+  rodapé, porque o contrato pede que a frase apareça de forma destacada. As
+  duas páginas internas (`conceito-visual-novo.html`,
+  `gerador-utm-facebook.html`) ficaram de fora de propósito: são `noindex` e
+  não têm link de afiliado. Os avisos em português que já existiam junto dos
+  links continuam onde estavam.
+- **YouTube e Facebook: ainda pendente.** A Lilly vai pôr a frase na aba
+  "Sobre" do canal, na descrição dos vídeos com link da Amazon e no "Sobre" da
+  Página do Facebook. É ação de conta, então é dela. Não confirmado.
 - Perfil pessoal do Facebook: a regra da casa é não pôr link de afiliado lá,
   só na Página. Isso **não** foi reconferido como cláusula oficial da Amazon
   Japão em 10/12; trate como precaução.

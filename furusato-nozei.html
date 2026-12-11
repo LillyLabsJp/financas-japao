@@ -716,6 +716,24 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "FURUSATO NOZEI 2026: ¥58.000 a menos no imposto — Simulação completa passo a passo",
+  "description": "Simulação completa do Furusato Nozei em português: quanto uma pessoa que paga ¥300.000 de imposto residencial por ano pode doar, como pedir o desconto pelo One-Stop e quanto volta no imposto do ano seguinte.",
+  "thumbnailUrl": "https://i.ytimg.com/vi/Jpo-mPsGL9M/maxresdefault.jpg",
+  "uploadDate": "2026-12-05",
+  "duration": "PT1M43S",
+  "embedUrl": "https://www.youtube.com/embed/Jpo-mPsGL9M",
+  "contentUrl": "https://www.youtube.com/watch?v=Jpo-mPsGL9M",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Finanças no Japão",
+    "url": "https://financasnojapao.com/"
+  }
+}
+</script>
 </head>
 <body>
 
@@ -1506,6 +1524,18 @@
     </div>
 
     <div class="conteudo">
+      <div class="fnj-video">
+        <h2 style="margin-top:0;">Veja a simulação em vídeo (1 min 43)</h2>
+        <p>A Ana paga ¥300.000 de imposto residencial no ano. Acompanhe, passo a passo, como ela doa ¥60.000 e termina pagando ¥2.000 a mais — com a geladeira cheia.</p>
+        <button class="fnj-video-moldura" type="button" data-youtube="Jpo-mPsGL9M" aria-label="Assistir: Furusato Nozei 2026, ¥58.000 a menos no imposto — simulação completa passo a passo">
+          <img src="https://i.ytimg.com/vi/Jpo-mPsGL9M/maxresdefault.jpg" alt="Miniatura do vídeo: Furusato Nozei 2026, ¥58.000 a menos no imposto" loading="lazy" width="1280" height="720">
+          <span class="fnj-video-play"></span>
+        </button>
+        <p class="fnj-video-legenda">O vídeo usa os mesmos números da calculadora desta página. Prefere ler? A história completa está logo abaixo.</p>
+      </div>
+    </div>
+
+    <div class="conteudo">
       <h2>Simulação real, do começo ao fim</h2>
       <p>O João trabalha em fábrica em Aichi, solteiro, ganha ¥3.500.000 por ano (com as extras). Pela calculadora, o limite dele deu <strong>¥31.000</strong>. Olha a história completa:</p>
 
@@ -1810,6 +1840,7 @@
       </div>
     </div>
     <div class="footer-bottom">
+      <p class="footer-amazon">O Finanças no Japão participa do Programa de Associados da Amazon e recebe comissões por compras qualificadas feitas pelos links. <span lang="ja">Amazonのアソシエイトとして、Finanças no Japãoは適格販売により収入を得ています。</span></p>
       <p>Este site tem finalidade informativa e não substitui aconselhamento financeiro, contábil ou jurídico profissional. Confira sempre as fontes oficiais antes de tomar decisões financeiras. © 2026 Finanças no Japão. Todos os direitos reservados.</p>
     </div>
   </div>
@@ -2134,6 +2165,23 @@ document.querySelectorAll('.calculator input, .calculator select').forEach(funct
 /* Aviso de prazo do Furusato: aparece so em novembro e dezembro e calcula
    sozinho os dias que faltam. Fora dessa epoca fica escondido. */
 (function(){var h=new Date(),m=h.getMonth();if(m<10)return;var a=h.getFullYear(),f=new Date(a,11,31,23,59,59),d=Math.ceil((f-h)/864e5);var t=m===11?(d<=1?'Hoje \u00e9 o \u00faltimo dia para doar no ano de '+a+'.':'Faltam '+d+' dias para doar no ano de '+a+' (prazo: 31 de dezembro).'):'Doa\u00e7\u00f5es de '+a+' s\u00f3 at\u00e9 31 de dezembro.';var els=document.querySelectorAll('.fnj-prazo');for(var i=0;i<els.length;i++){els[i].textContent='\u23f0 '+t;els[i].hidden=false;}})();
+</script>
+<script>
+/* Video: troca a miniatura pelo player do YouTube no clique. Assim a pagina nao
+   carrega script de terceiro para quem nunca aperta o play. */
+document.querySelectorAll('.fnj-video-moldura').forEach(function (moldura) {
+  moldura.addEventListener('click', function () {
+    var id = moldura.getAttribute('data-youtube');
+    if (!id || moldura.querySelector('iframe')) return;
+    var iframe = document.createElement('iframe');
+    iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+    iframe.title = 'Furusato Nozei 2026: simulacao completa';
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.allowFullscreen = true;
+    moldura.innerHTML = '';
+    moldura.appendChild(iframe);
+  });
+});
 </script>
 </body>
 </html>

@@ -635,6 +635,79 @@ p { margin: 0 0 1em; }
   color: var(--color-text-faint);
 }
 
+/* Frase de associado da Amazon: exigida pelo contrato do programa japones (secao 5).
+   Fica acima do aviso legal e com cor mais forte que o resto do rodape, porque o
+   contrato pede que a frase apareca de forma destacada. */
+.footer-amazon {
+  margin: 0 0 10px;
+  color: var(--color-text-muted);
+}
+
+/* Bloco de video (YouTube). Carrega so a miniatura; o player entra no clique,
+   para nao pesar a pagina nem puxar scripts do YouTube em quem nunca assiste. */
+.fnj-video {
+  margin: 32px 0;
+}
+.fnj-video-moldura {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  display: block;
+}
+.fnj-video-moldura img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.fnj-video-moldura iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.fnj-video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 68px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.72);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+}
+.fnj-video-moldura:hover .fnj-video-play,
+.fnj-video-moldura:focus-visible .fnj-video-play {
+  background: #e62117;
+}
+.fnj-video-play::after {
+  content: "";
+  border-style: solid;
+  border-width: 11px 0 11px 19px;
+  border-color: transparent transparent transparent #fff;
+  margin-left: 4px;
+}
+.fnj-video-legenda {
+  margin: 10px 0 0;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+.footer-amazon span[lang="ja"] {
+  display: inline-block;
+}
+
 /* Placeholder / coming soon page */
 .coming-soon {
   text-align: center;

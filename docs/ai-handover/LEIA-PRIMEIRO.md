@@ -227,12 +227,13 @@ Tudo sobre afiliados, inclusive as regras de divulgação, está em
 
 **Pendências novas, de 3/12 a 10/12/2026:**
 
-9. **Frase de associado da Amazon no site.** O contrato da Amazon Japão (§5)
-   exige 「Amazonのアソシエイトとして、Finanças no Japãoは適格販売により収入を得ています。」
-   ou frase substancialmente igual, em lugar visível. O site ainda não tem
-   essa frase, nem a versão em português que a Lilly escolheu em 10/12.
-   Mexe em página pública, então precisa do aval dela. Detalhes em
-   `AFILIADOS-E-CANAIS.md` §4.
+9. ~~**Frase de associado da Amazon no site.**~~ **Resolvida em 11/12/2026.**
+   As duas frases (a oficial em japonês e a escolhida pela Lilly em português)
+   estão no `footer-bottom` das 33 páginas públicas, acima do aviso legal, com
+   a classe `.footer-amazon`. Falta ainda pôr a frase no **canal do YouTube**
+   (aba "Sobre" e descrição dos vídeos com link) e na **Página do Facebook**
+   ("Sobre" e texto de cada post com link) — ação de conta, é da Lilly.
+   Detalhes em `AFILIADOS-E-CANAIS.md` §4.
 10. **`amazon-furusato-nozei.html` — quatro decisões da Lilly em aberto desde
     5/12.** A página ainda mostra "Revisado em 30 de julho de 2026". Não tem
     aviso do prazo de 31/12 e não tem evento de clique do GA4 nos links. Os
