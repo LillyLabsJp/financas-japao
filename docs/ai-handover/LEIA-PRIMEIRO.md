@@ -377,3 +377,37 @@ Rakuten; vídeos publicados no YouTube e na Página do Facebook.
 - **Tarefas agendadas no Claude:** "Vigiar reabertura do Working Holiday
   Japão" (diária, até 28/02/2027) e "Alerta ia video teste gratis" (semanal).
   As duas **dependem da assinatura do Claude**.
+- **11/12:** frase de associado da Amazon publicada no `footer-bottom` das 33
+  páginas públicas e também na descrição do canal do YouTube e na bio da
+  fanpage do Facebook. Na bio do Facebook entrou só a frase oficial em
+  japonês: o campo aceita 255 caracteres e sobravam 103, menos que a frase em
+  português. Pendência 9 encerrada.
+- **11/12:** primeiro vídeo embutido no site. O da simulação (5/12,
+  `Jpo-mPsGL9M`) entrou no pilar do Furusato antes da seção "Simulação real",
+  com carregamento adiado (só a miniatura; o player do YouTube é criado no
+  clique) e `VideoObject` em JSON-LD. Padrão novo: todo vídeo embutido segue
+  esse formato, para não pesar página que já ranqueia.
+- **11/12:** Short publicado (`mKlBDWU9xpE`), a partir do
+  `Furusato_Simulacao_Ana_Reels.mp4`, com etiqueta `fnjyoutube-22` e vídeo
+  relacionado apontando para o vídeo longo.
+
+### Diagnóstico de alcance, 11/12/2026
+
+Levantado nesta data, contra os canais:
+
+| Canal | Números |
+|---|---|
+| Fanpage (facebook.com/alves.lian) | 2.300 seguidores; 4 publicações em 4 meses (8/8, 11/8, 1/10, 5/12); os dois reels de 5/12 com 1 interação cada |
+| YouTube | 16 inscritos; vídeo de 5/12 com 19 visualizações em 6 dias; vídeos de agosto e outubro com 196 e 277 |
+| Search Console (nov) | 89 cliques, 2,03 mil impressões |
+
+**O gargalo não é produção nem distribuição — é cadência.** Há sete vídeos de
+Furusato prontos na pasta Downloads e só dois foram usados. A hipótese de
+trabalho é que o Facebook cortou o alcance orgânico da Página por inatividade:
+publicar uma vez por mês mantém o ciclo de entrega baixa.
+
+O calendário de recuperação (12 a 31/12, 15 publicações, textos prontos) está
+no Projeto do Claude, doc "Calendário de publicação — Furusato até 31/12".
+**Ponto de decisão: se até 23/12 o alcance seguir em 1 ou 2 interações por
+post, a causa não é cadência** e vale investigar restrições da própria Página
+antes de produzir mais.

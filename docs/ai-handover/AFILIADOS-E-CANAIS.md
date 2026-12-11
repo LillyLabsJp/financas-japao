@@ -176,9 +176,17 @@ oficial em japonês**.
   `gerador-utm-facebook.html`) ficaram de fora de propósito: são `noindex` e
   não têm link de afiliado. Os avisos em português que já existiam junto dos
   links continuam onde estavam.
-- **YouTube e Facebook: ainda pendente.** A Lilly vai pôr a frase na aba
-  "Sobre" do canal, na descrição dos vídeos com link da Amazon e no "Sobre" da
-  Página do Facebook. É ação de conta, então é dela. Não confirmado.
+- **YouTube: feito em 11/12/2026.** A frase em português e a oficial em japonês
+  estão no fim da descrição do canal (campo de 1000 caracteres, hoje em 994 —
+  resta pouca folga para texto novo ali). A descrição dos vídeos com link da
+  Amazon já trazia as duas frases antes do corte "...mais".
+- **Facebook: feito em 11/12/2026, parcialmente.** A fanpage é
+  **facebook.com/alves.lian** ("Lian Alves", 2.300 seguidores) — não existe
+  Página com o nome "Finanças no Japão". Na bio entrou **só a frase oficial em
+  japonês**: o campo aceita 255 caracteres, o texto já usava 152, e a frase em
+  português tem cerca de 130. Se a frase em português precisar aparecer, será
+  preciso encurtar a bio. A seção "Detalhes" da Página não tem campo de texto
+  longo.
 - Perfil pessoal do Facebook: a regra da casa é não pôr link de afiliado lá,
   só na Página. Isso **não** foi reconferido como cláusula oficial da Amazon
   Japão em 10/12; trate como precaução.
